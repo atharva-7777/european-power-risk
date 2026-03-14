@@ -1,0 +1,15 @@
+
+Gas Fundamentals:
+TTF gas is currently trading at 50.19 EUR/MWh. EU gas storage stands at 60.5%, which is -19.4 ppt relative to the seasonal average. Storage levels indicate tightness in the gas market. Gas momentum (MA5 - MA20) of 10.19 EUR/MWh confirms a bullish near-term trend.
+
+Carbon Market:
+EU carbon prices are trading at 66.26 EUR/t, contributing approximately 23.19 EUR/MWh to the CCGT marginal cost stack at a 0.35 tCO2/MWh emission factor. Carbon momentum of -2.33 signals a softening cost floor for power generation.
+
+Power Market Implications:
+German day-ahead power prices are approximately 115.44 EUR/MWh. The clean spark spread is 1.9 EUR/MWh, indicating tight generation margins for gas-fired power plants. The clean dark spread is 25.32 EUR/MWh.
+
+Fuel Switching Signal:
+The fuel switching signal is -23.42 EUR/MWh. Coal generation is currently more economical than gas at the margin, suppressing gas demand for power.
+
+Risk Outlook:
+Gas storage trajectory and carbon price momentum remain the key drivers of European power price risk. The storage deficit of 19.4 ppt below seasonal norms is the primary structural upside risk for TTF and power in the near term.
